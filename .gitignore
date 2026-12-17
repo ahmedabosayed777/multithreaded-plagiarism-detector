@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.exe
+*.class
+c/plag_seq
+c/plag_mt
